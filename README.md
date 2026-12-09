@@ -6,7 +6,7 @@ Cuento con experiencia práctica en desarrollo backend, especialmente con PHP, A
 Me interesa crear soluciones de software útiles, comprender cómo funcionan los sistemas y seguir creciendo como desarrollador, con especial interés en el backend, las arquitecturas cloud y la automatización.
 
 
-## 🌐 Redes sociales:
+## 💬 Contacta conmigo:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/esteban-alexander-laica-caizaguano-9115a7328/) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:slavkft@gmail.com)
 
